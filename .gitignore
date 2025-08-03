@@ -1,0 +1,26 @@
+# Next.js build output
+.next/
+
+# Node modules
+node_modules/
+
+# Dependency lock file (optional, depending on team practice)
+package-lock.json
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Zip or archive files
+*.zip
+
+# Log files
+*.log
+
+# Environment variables (if you have any)
+.env
+.env.*
+
+# TypeScript build info
+*.tsbuildinfo
+
