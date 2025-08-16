@@ -33,8 +33,18 @@ export const socialLinks = [
 
 export const projects: Project[] = [
   {
+    title: "LLM Powered Smart Customer Support Agent",
+    description:
+      "An intelligent support agent that can fetch a user's recent orders, search product docs to answer tricky questions, and open a help ticket",
+    image:
+      "https://miro.medium.com/v2/resize:fit:1100/format:webp/1*3Frnny6m2JH3matVe278cQ.jpeg",
+    imageHint: "LLM powered customer support agent",
+    link: "https://medium.com/@sneharshbelsare/llm-powered-smart-customer-support-agent-rag-react-in-a-streamlit-demo-42faf2d18b27",
+  },
+  {
     title: "Chat with your Dataframe",
-    description: "A Conversational AI for Pandas DataFrames",
+    description:
+      "Introducing Chat DataFrame, an intuitive app that lets you chat with your DataFrame using natural language! This app transforms the way you interact with your data, making insights accessible to everyone",
     image:
       "https://miro.medium.com/v2/resize:fit:2000/format:webp/1*6pGLuYdFvn8Kr1i_h_pU_Q.png",
     imageHint: "abstract search interface",
@@ -42,18 +52,12 @@ export const projects: Project[] = [
   },
   {
     title: "AI Image Generator",
-    description: "AI image generator powered by FLUX.1 [schnell].",
+    description:
+      "Create Anything, Instantly: An AI Image Generator that turns your ideas into stunning visuals with just a few words.",
     image:
       "https://miro.medium.com/v2/resize:fit:2000/format:webp/1*NCkDwJKlC-BtlRoHrOOnzQ.jpeg",
     imageHint: "AI image generator",
     link: "https://sb-ai-img-gen.streamlit.app/",
-  },
-  {
-    title: "Customer Support Chatbot",
-    description:
-      "An intelligent chatbot that provides instant, 24/7 customer support, capable of handling complex queries and escalating when necessary.",
-    image: "https://placehold.co/600x400.png",
-    imageHint: "chatbot conversation ui",
   },
 ];
 
